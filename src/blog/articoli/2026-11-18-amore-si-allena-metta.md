@@ -96,6 +96,6 @@ E quell'abbraccio, lo giuro, non si ferma mai a una persona sola. Passa da te a 
 
 <div class="articolo-box">
 <p><strong>I diari Metta sono disponibili su Amazon</strong></p>
-<p>Diario della Gentilezza Amorevole – Edizione per adulti</p>
-<p>Diario della Gentilezza Amorevole – Edizione per bambini</p>
+<p><a href="https://www.amazon.it/dp/B0HSHTRL9V" target="_blank" rel="noopener">Diario della Gentilezza Amorevole – Edizione per adulti <span aria-hidden="true">→</span></a></p>
+<p><a href="https://www.amazon.it/dp/B0HTP7TW4L" target="_blank" rel="noopener">Diario della Gentilezza Amorevole – Edizione per bambini <span aria-hidden="true">→</span></a></p>
 </div>
